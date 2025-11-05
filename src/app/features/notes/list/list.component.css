@@ -1,0 +1,9 @@
+.note {
+  transition-property: opacity, transform;
+  transition-duration: 500ms;
+  transition-delay: calc(200ms * var(--index));
+  @starting-style {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+}
